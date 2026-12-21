@@ -1,0 +1,12 @@
+# Core dependencies (no GPU required for dataset gen, validators, metrics, and CI smoke tests)
+pillow>=10.0.0
+numpy>=1.26.0
+pydantic>=2.6.0
+pytest>=8.0.0
+
+# Optional real Patram 1.5 (7B) GPU dependencies — uncomment on Colab/Kaggle/GPU machine:
+# torch>=2.3.0
+# transformers>=4.45.0
+# accelerate>=0.30.0
+# bitsandbytes>=0.43.0  # optional 4-bit quantization for 16GB T4 GPUs
+# httpx>=0.27.0         # optional for --backend patram_openai (vLLM endpoint)

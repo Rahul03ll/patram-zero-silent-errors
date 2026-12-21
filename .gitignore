@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.zip
+# Smoke-test artifacts verify pipeline code only; commit real GPU results separately
+results_smoke/
+# Generated deterministically (seed=2026) by evaluate.py / scripts/generate_synthetic_dataset.py
+data/synthetic/
